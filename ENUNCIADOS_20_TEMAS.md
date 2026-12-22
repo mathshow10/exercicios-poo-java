@@ -8,7 +8,7 @@ Os valores esperados abaixo são para **3** unidades — use para conferir sua s
 
 ## 01. Hospital Inteligente  (`T01_Hospital`)
 
-Criar a interface ServicoHospitalar com os metodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata AtendimentoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Internacao, Fisioterapia e AlimentacaoHospitalar, cada uma com seu atributo especifico: Internacao (tipoLeito); Fisioterapia (tipoTratamento); AlimentacaoHospitalar (tipoDieta). Por fim, criar HospitalInteligente com main para solicitar dias de internacao/tratamento e exibir os custos com e sem acompanhante.
+Criar a interface ServicoHospitalar com os métodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata AtendimentoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Internacao, Fisioterapia e AlimentacaoHospitalar, cada uma com seu atributo específico: Internacao (tipoLeito); Fisioterapia (tipoTratamento); AlimentacaoHospitalar (tipoDieta). Por fim, criar HospitalInteligente com main para solicitar dias de internação/tratamento e exibir os custos com e sem acompanhante.
 
 Interface `ServicoHospitalar` · abstrata `AtendimentoBase` · principal `HospitalInteligente` · unidade `dias` · extra: acompanhante
 
@@ -20,9 +20,9 @@ Interface `ServicoHospitalar` · abstrata `AtendimentoBase` · principal `Hospit
 
 ## 02. Escola de Cursos  (`T02_Escola`)
 
-Criar a interface CursoEscola com os metodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata CursoBase, com os atributos nome, descricao e precoBase. Criar as subclasses CursoIngles, CursoInformatica e ReforcoEscolar, cada uma com seu atributo especifico: CursoIngles (nivel); CursoInformatica (software); ReforcoEscolar (disciplina). Por fim, criar EscolaInteligente com main para solicitar meses de curso e exibir os custos com e sem material didatico.
+Criar a interface CursoEscola com os métodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata CursoBase, com os atributos nome, descricao e precoBase. Criar as subclasses CursoIngles, CursoInformatica e ReforcoEscolar, cada uma com seu atributo específico: CursoIngles (nivel); CursoInformatica (software); ReforcoEscolar (disciplina). Por fim, criar EscolaInteligente com main para solicitar meses de curso e exibir os custos com e sem material didático.
 
-Interface `CursoEscola` · abstrata `CursoBase` · principal `EscolaInteligente` · unidade `meses` · extra: material didatico
+Interface `CursoEscola` · abstrata `CursoBase` · principal `EscolaInteligente` · unidade `meses` · extra: material didático
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Interface `CursoEscola` · abstrata `CursoBase` · principal `EscolaInteligente`
 
 ## 03. Academia Fitness  (`T03_Academia`)
 
-Criar a interface PlanoAcademia com os metodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PlanoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Musculacao, Natacao e Pilates, cada uma com seu atributo especifico: Musculacao (turno); Natacao (estilo); Pilates (tipoAula). Por fim, criar AcademiaInteligente com main para solicitar meses de plano e exibir os custos com e sem personal trainer.
+Criar a interface PlanoAcademia com os métodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PlanoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Musculacao, Natacao e Pilates, cada uma com seu atributo específico: Musculacao (turno); Natacao (estilo); Pilates (tipoAula). Por fim, criar AcademiaInteligente com main para solicitar meses de plano e exibir os custos com e sem personal trainer.
 
 Interface `PlanoAcademia` · abstrata `PlanoBase` · principal `AcademiaInteligente` · unidade `meses` · extra: personal trainer
 
@@ -42,9 +42,9 @@ Interface `PlanoAcademia` · abstrata `PlanoBase` · principal `AcademiaIntelige
 | `Natacao` | `estilo` | R$ 150,00 | R$ 50,00 | R$ 450,00 | R$ 600,00 |
 | `Pilates` | `tipoAula` | R$ 200,00 | R$ 60,00 | R$ 600,00 | R$ 780,00 |
 
-## 04. Locadora de Veiculos  (`T04_Locadora`)
+## 04. Locadora de Veículos  (`T04_Locadora`)
 
-Criar a interface LocacaoVeiculo com os metodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata LocacaoBase, com os atributos nome, descricao e precoBase. Criar as subclasses AluguelCarro, AluguelMoto e AluguelCaminhao, cada uma com seu atributo especifico: AluguelCarro (categoria); AluguelMoto (cilindrada); AluguelCaminhao (capacidade). Por fim, criar LocadoraInteligente com main para solicitar dias de aluguel e exibir os custos com e sem seguro total.
+Criar a interface LocacaoVeiculo com os métodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata LocacaoBase, com os atributos nome, descricao e precoBase. Criar as subclasses AluguelCarro, AluguelMoto e AluguelCaminhao, cada uma com seu atributo específico: AluguelCarro (categoria); AluguelMoto (cilindrada); AluguelCaminhao (capacidade). Por fim, criar LocadoraInteligente com main para solicitar dias de aluguel e exibir os custos com e sem seguro total.
 
 Interface `LocacaoVeiculo` · abstrata `LocacaoBase` · principal `LocadoraInteligente` · unidade `dias` · extra: seguro total
 
@@ -56,7 +56,7 @@ Interface `LocacaoVeiculo` · abstrata `LocacaoBase` · principal `LocadoraIntel
 
 ## 05. Estacionamento  (`T05_Estacionamento`)
 
-Criar a interface ServicoEstacionamento com os metodos calcularCusto(int horas), calcularCusto(int horas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata VagaBase, com os atributos nome, descricao e precoBase. Criar as subclasses VagaCarro, VagaMoto e VagaCaminhonete, cada uma com seu atributo especifico: VagaCarro (placa); VagaMoto (placa); VagaCaminhonete (placa). Por fim, criar EstacionamentoInteligente com main para solicitar horas de permanencia e exibir os custos com e sem manobrista.
+Criar a interface ServicoEstacionamento com os métodos calcularCusto(int horas), calcularCusto(int horas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata VagaBase, com os atributos nome, descricao e precoBase. Criar as subclasses VagaCarro, VagaMoto e VagaCaminhonete, cada uma com seu atributo específico: VagaCarro (placa); VagaMoto (placa); VagaCaminhonete (placa). Por fim, criar EstacionamentoInteligente com main para solicitar horas de permanência e exibir os custos com e sem manobrista.
 
 Interface `ServicoEstacionamento` · abstrata `VagaBase` · principal `EstacionamentoInteligente` · unidade `horas` · extra: manobrista
 
@@ -68,9 +68,9 @@ Interface `ServicoEstacionamento` · abstrata `VagaBase` · principal `Estaciona
 
 ## 06. Pet Shop  (`T06_PetShop`)
 
-Criar a interface ServicoPetShop com os metodos calcularCusto(int sessoes), calcularCusto(int sessoes, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoPetBase, com os atributos nome, descricao e precoBase. Criar as subclasses BanhoPet, TosaPet e HospedagemPet, cada uma com seu atributo especifico: BanhoPet (porte); TosaPet (tipoTosa); HospedagemPet (especie). Por fim, criar PetShopInteligente com main para solicitar sessoes/diarias e exibir os custos com e sem servico extra.
+Criar a interface ServicoPetShop com os métodos calcularCusto(int sessoes), calcularCusto(int sessoes, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoPetBase, com os atributos nome, descricao e precoBase. Criar as subclasses BanhoPet, TosaPet e HospedagemPet, cada uma com seu atributo específico: BanhoPet (porte); TosaPet (tipoTosa); HospedagemPet (especie). Por fim, criar PetShopInteligente com main para solicitar sessões/diárias e exibir os custos com e sem serviço extra.
 
-Interface `ServicoPetShop` · abstrata `ServicoPetBase` · principal `PetShopInteligente` · unidade `sessoes` · extra: servico extra
+Interface `ServicoPetShop` · abstrata `ServicoPetBase` · principal `PetShopInteligente` · unidade `sessoes` · extra: serviço extra
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Interface `ServicoPetShop` · abstrata `ServicoPetBase` · principal `PetShopInt
 
 ## 07. Restaurante Delivery  (`T07_Delivery`)
 
-Criar a interface PedidoDelivery com os metodos calcularCusto(int quantidade), calcularCusto(int quantidade, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PedidoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Pizza, Hamburguer e Marmita, cada uma com seu atributo especifico: Pizza (sabor); Hamburguer (ponto); Marmita (prato). Por fim, criar DeliveryInteligente com main para solicitar itens (quantidade) e exibir os custos com e sem adicionais.
+Criar a interface PedidoDelivery com os métodos calcularCusto(int quantidade), calcularCusto(int quantidade, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PedidoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Pizza, Hamburguer e Marmita, cada uma com seu atributo específico: Pizza (sabor); Hamburguer (ponto); Marmita (prato). Por fim, criar DeliveryInteligente com main para solicitar itens (quantidade) e exibir os custos com e sem adicionais.
 
 Interface `PedidoDelivery` · abstrata `PedidoBase` · principal `DeliveryInteligente` · unidade `quantidade` · extra: adicionais
 
@@ -92,7 +92,7 @@ Interface `PedidoDelivery` · abstrata `PedidoBase` · principal `DeliveryInteli
 
 ## 08. Cinema  (`T08_Cinema`)
 
-Criar a interface IngressoCinema com os metodos calcularCusto(int quantidade), calcularCusto(int quantidade, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata IngressoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Sessao2D, Sessao3D e SessaoIMAX, cada uma com seu atributo especifico: Sessao2D (filme); Sessao3D (filme); SessaoIMAX (filme). Por fim, criar CinemaInteligente com main para solicitar ingressos (quantidade) e exibir os custos com e sem combo pipoca.
+Criar a interface IngressoCinema com os métodos calcularCusto(int quantidade), calcularCusto(int quantidade, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata IngressoBase, com os atributos nome, descricao e precoBase. Criar as subclasses Sessao2D, Sessao3D e SessaoIMAX, cada uma com seu atributo específico: Sessao2D (filme); Sessao3D (filme); SessaoIMAX (filme). Por fim, criar CinemaInteligente com main para solicitar ingressos (quantidade) e exibir os custos com e sem combo pipoca.
 
 Interface `IngressoCinema` · abstrata `IngressoBase` · principal `CinemaInteligente` · unidade `quantidade` · extra: combo pipoca
 
@@ -104,7 +104,7 @@ Interface `IngressoCinema` · abstrata `IngressoBase` · principal `CinemaInteli
 
 ## 09. Transportadora  (`T09_Transportadora`)
 
-Criar a interface ServicoFrete com os metodos calcularCusto(int km), calcularCusto(int km, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata FreteBase, com os atributos nome, descricao e precoBase. Criar as subclasses EntregaPadrao, EntregaExpressa e EntregaRefrigerada, cada uma com seu atributo especifico: EntregaPadrao (tipoCarga); EntregaExpressa (prazo); EntregaRefrigerada (temperatura). Por fim, criar TransportadoraInteligente com main para solicitar quilometros (km) e exibir os custos com e sem seguro da carga.
+Criar a interface ServicoFrete com os métodos calcularCusto(int km), calcularCusto(int km, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata FreteBase, com os atributos nome, descricao e precoBase. Criar as subclasses EntregaPadrao, EntregaExpressa e EntregaRefrigerada, cada uma com seu atributo específico: EntregaPadrao (tipoCarga); EntregaExpressa (prazo); EntregaRefrigerada (temperatura). Por fim, criar TransportadoraInteligente com main para solicitar quilômetros (km) e exibir os custos com e sem seguro da carga.
 
 Interface `ServicoFrete` · abstrata `FreteBase` · principal `TransportadoraInteligente` · unidade `km` · extra: seguro da carga
 
@@ -116,7 +116,7 @@ Interface `ServicoFrete` · abstrata `FreteBase` · principal `TransportadoraInt
 
 ## 10. Plataforma de Streaming  (`T10_Streaming`)
 
-Criar a interface AssinaturaStreaming com os metodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata AssinaturaBase, com os atributos nome, descricao e precoBase. Criar as subclasses StreamingFilmes, StreamingMusica e StreamingJogos, cada uma com seu atributo especifico: StreamingFilmes (qualidade); StreamingMusica (planoMusica); StreamingJogos (plataforma). Por fim, criar StreamingInteligente com main para solicitar meses de assinatura e exibir os custos com e sem pacote premium.
+Criar a interface AssinaturaStreaming com os métodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata AssinaturaBase, com os atributos nome, descricao e precoBase. Criar as subclasses StreamingFilmes, StreamingMusica e StreamingJogos, cada uma com seu atributo específico: StreamingFilmes (qualidade); StreamingMusica (planoMusica); StreamingJogos (plataforma). Por fim, criar StreamingInteligente com main para solicitar meses de assinatura e exibir os custos com e sem pacote premium.
 
 Interface `AssinaturaStreaming` · abstrata `AssinaturaBase` · principal `StreamingInteligente` · unidade `meses` · extra: pacote premium
 
@@ -128,9 +128,9 @@ Interface `AssinaturaStreaming` · abstrata `AssinaturaBase` · principal `Strea
 
 ## 11. Biblioteca  (`T11_Biblioteca`)
 
-Criar a interface EmprestimoBiblioteca com os metodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata EmprestimoBase, com os atributos nome, descricao e precoBase. Criar as subclasses EmprestimoLivro, EmprestimoRevista e ReservaSalaEstudo, cada uma com seu atributo especifico: EmprestimoLivro (genero); EmprestimoRevista (edicao); ReservaSalaEstudo (sala). Por fim, criar BibliotecaInteligente com main para solicitar dias de emprestimo/uso e exibir os custos com e sem entrega em domicilio.
+Criar a interface EmprestimoBiblioteca com os métodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata EmprestimoBase, com os atributos nome, descricao e precoBase. Criar as subclasses EmprestimoLivro, EmprestimoRevista e ReservaSalaEstudo, cada uma com seu atributo específico: EmprestimoLivro (genero); EmprestimoRevista (edicao); ReservaSalaEstudo (sala). Por fim, criar BibliotecaInteligente com main para solicitar dias de empréstimo/uso e exibir os custos com e sem entrega em domicílio.
 
-Interface `EmprestimoBiblioteca` · abstrata `EmprestimoBase` · principal `BibliotecaInteligente` · unidade `dias` · extra: entrega em domicilio
+Interface `EmprestimoBiblioteca` · abstrata `EmprestimoBase` · principal `BibliotecaInteligente` · unidade `dias` · extra: entrega em domicílio
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -140,9 +140,9 @@ Interface `EmprestimoBiblioteca` · abstrata `EmprestimoBase` · principal `Bibl
 
 ## 12. Banco Digital  (`T12_Banco`)
 
-Criar a interface ServicoBancario com os metodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoBancarioBase, com os atributos nome, descricao e precoBase. Criar as subclasses ContaCorrente, CartaoCredito e SeguroVida, cada uma com seu atributo especifico: ContaCorrente (tipoConta); CartaoCredito (bandeira); SeguroVida (cobertura). Por fim, criar BancoInteligente com main para solicitar meses de contratacao e exibir os custos com e sem pacote de protecao.
+Criar a interface ServicoBancario com os métodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoBancarioBase, com os atributos nome, descricao e precoBase. Criar as subclasses ContaCorrente, CartaoCredito e SeguroVida, cada uma com seu atributo específico: ContaCorrente (tipoConta); CartaoCredito (bandeira); SeguroVida (cobertura). Por fim, criar BancoInteligente com main para solicitar meses de contratação e exibir os custos com e sem pacote de proteção.
 
-Interface `ServicoBancario` · abstrata `ServicoBancarioBase` · principal `BancoInteligente` · unidade `meses` · extra: pacote de protecao
+Interface `ServicoBancario` · abstrata `ServicoBancarioBase` · principal `BancoInteligente` · unidade `meses` · extra: pacote de proteção
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -150,11 +150,11 @@ Interface `ServicoBancario` · abstrata `ServicoBancarioBase` · principal `Banc
 | `CartaoCredito` | `bandeira` | R$ 25,00 | R$ 10,00 | R$ 75,00 | R$ 105,00 |
 | `SeguroVida` | `cobertura` | R$ 60,00 | R$ 20,00 | R$ 180,00 | R$ 240,00 |
 
-## 13. Oficina Mecanica  (`T13_Oficina`)
+## 13. Oficina Mecânica  (`T13_Oficina`)
 
-Criar a interface ServicoOficina com os metodos calcularCusto(int horas), calcularCusto(int horas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoMecanicoBase, com os atributos nome, descricao e precoBase. Criar as subclasses TrocaOleo, Alinhamento e RevisaoCompleta, cada uma com seu atributo especifico: TrocaOleo (tipoOleo); Alinhamento (aro); RevisaoCompleta (quilometragem). Por fim, criar OficinaInteligente com main para solicitar horas de servico e exibir os custos com e sem pecas originais.
+Criar a interface ServicoOficina com os métodos calcularCusto(int horas), calcularCusto(int horas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoMecanicoBase, com os atributos nome, descricao e precoBase. Criar as subclasses TrocaOleo, Alinhamento e RevisaoCompleta, cada uma com seu atributo específico: TrocaOleo (tipoOleo); Alinhamento (aro); RevisaoCompleta (quilometragem). Por fim, criar OficinaInteligente com main para solicitar horas de serviço e exibir os custos com e sem peças originais.
 
-Interface `ServicoOficina` · abstrata `ServicoMecanicoBase` · principal `OficinaInteligente` · unidade `horas` · extra: pecas originais
+Interface `ServicoOficina` · abstrata `ServicoMecanicoBase` · principal `OficinaInteligente` · unidade `horas` · extra: peças originais
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -162,9 +162,9 @@ Interface `ServicoOficina` · abstrata `ServicoMecanicoBase` · principal `Ofici
 | `Alinhamento` | `aro` | R$ 60,00 | R$ 20,00 | R$ 180,00 | R$ 240,00 |
 | `RevisaoCompleta` | `quilometragem` | R$ 150,00 | R$ 50,00 | R$ 450,00 | R$ 600,00 |
 
-## 14. Companhia Aerea  (`T14_CompanhiaAerea`)
+## 14. Companhia Aérea  (`T14_CompanhiaAerea`)
 
-Criar a interface PassagemAerea com os metodos calcularCusto(int passageiros), calcularCusto(int passageiros, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PassagemBase, com os atributos nome, descricao e precoBase. Criar as subclasses ClasseEconomica, ClasseExecutiva e PrimeiraClasse, cada uma com seu atributo especifico: ClasseEconomica (assento); ClasseExecutiva (servicoBordo); PrimeiraClasse (lounge). Por fim, criar CompanhiaAereaInteligente com main para solicitar passageiros e exibir os custos com e sem bagagem extra.
+Criar a interface PassagemAerea com os métodos calcularCusto(int passageiros), calcularCusto(int passageiros, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PassagemBase, com os atributos nome, descricao e precoBase. Criar as subclasses ClasseEconomica, ClasseExecutiva e PrimeiraClasse, cada uma com seu atributo específico: ClasseEconomica (assento); ClasseExecutiva (servicoBordo); PrimeiraClasse (lounge). Por fim, criar CompanhiaAereaInteligente com main para solicitar passageiros e exibir os custos com e sem bagagem extra.
 
 Interface `PassagemAerea` · abstrata `PassagemBase` · principal `CompanhiaAereaInteligente` · unidade `passageiros` · extra: bagagem extra
 
@@ -174,9 +174,9 @@ Interface `PassagemAerea` · abstrata `PassagemBase` · principal `CompanhiaAere
 | `ClasseExecutiva` | `servicoBordo` | R$ 2.500,00 | R$ 300,00 | R$ 7.500,00 | R$ 8.400,00 |
 | `PrimeiraClasse` | `lounge` | R$ 6.000,00 | R$ 500,00 | R$ 18.000,00 | R$ 19.500,00 |
 
-## 15. Agencia de Viagens  (`T15_AgenciaViagens`)
+## 15. Agência de Viagens  (`T15_AgenciaViagens`)
 
-Criar a interface PacoteViagem com os metodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PacoteBase, com os atributos nome, descricao e precoBase. Criar as subclasses PacoteNacional, PacoteInternacional e Cruzeiro, cada uma com seu atributo especifico: PacoteNacional (destino); PacoteInternacional (pais); Cruzeiro (navio). Por fim, criar AgenciaViagensInteligente com main para solicitar dias de viagem e exibir os custos com e sem passeios guiados.
+Criar a interface PacoteViagem com os métodos calcularCusto(int dias), calcularCusto(int dias, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PacoteBase, com os atributos nome, descricao e precoBase. Criar as subclasses PacoteNacional, PacoteInternacional e Cruzeiro, cada uma com seu atributo específico: PacoteNacional (destino); PacoteInternacional (pais); Cruzeiro (navio). Por fim, criar AgenciaViagensInteligente com main para solicitar dias de viagem e exibir os custos com e sem passeios guiados.
 
 Interface `PacoteViagem` · abstrata `PacoteBase` · principal `AgenciaViagensInteligente` · unidade `dias` · extra: passeios guiados
 
@@ -188,9 +188,9 @@ Interface `PacoteViagem` · abstrata `PacoteBase` · principal `AgenciaViagensIn
 
 ## 16. Coworking  (`T16_Coworking`)
 
-Criar a interface EspacoCoworking com os metodos calcularCusto(int horas), calcularCusto(int horas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata EspacoBase, com os atributos nome, descricao e precoBase. Criar as subclasses MesaCompartilhada, SalaReuniao e Auditorio, cada uma com seu atributo especifico: MesaCompartilhada (andar); SalaReuniao (capacidade); Auditorio (lugares). Por fim, criar CoworkingInteligente com main para solicitar horas de uso e exibir os custos com e sem cafe e equipamentos.
+Criar a interface EspacoCoworking com os métodos calcularCusto(int horas), calcularCusto(int horas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata EspacoBase, com os atributos nome, descricao e precoBase. Criar as subclasses MesaCompartilhada, SalaReuniao e Auditorio, cada uma com seu atributo específico: MesaCompartilhada (andar); SalaReuniao (capacidade); Auditorio (lugares). Por fim, criar CoworkingInteligente com main para solicitar horas de uso e exibir os custos com e sem café e equipamentos.
 
-Interface `EspacoCoworking` · abstrata `EspacoBase` · principal `CoworkingInteligente` · unidade `horas` · extra: cafe e equipamentos
+Interface `EspacoCoworking` · abstrata `EspacoBase` · principal `CoworkingInteligente` · unidade `horas` · extra: café e equipamentos
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -200,7 +200,7 @@ Interface `EspacoCoworking` · abstrata `EspacoBase` · principal `CoworkingInte
 
 ## 17. Operadora de Telecom  (`T17_Operadora`)
 
-Criar a interface PlanoTelecom com os metodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PlanoBase, com os atributos nome, descricao e precoBase. Criar as subclasses PlanoInternet, PlanoCelular e TvAssinatura, cada uma com seu atributo especifico: PlanoInternet (velocidade); PlanoCelular (franquia); TvAssinatura (pacote). Por fim, criar OperadoraInteligente com main para solicitar meses de plano e exibir os custos com e sem pacote adicional.
+Criar a interface PlanoTelecom com os métodos calcularCusto(int meses), calcularCusto(int meses, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata PlanoBase, com os atributos nome, descricao e precoBase. Criar as subclasses PlanoInternet, PlanoCelular e TvAssinatura, cada uma com seu atributo específico: PlanoInternet (velocidade); PlanoCelular (franquia); TvAssinatura (pacote). Por fim, criar OperadoraInteligente com main para solicitar meses de plano e exibir os custos com e sem pacote adicional.
 
 Interface `PlanoTelecom` · abstrata `PlanoBase` · principal `OperadoraInteligente` · unidade `meses` · extra: pacote adicional
 
@@ -212,7 +212,7 @@ Interface `PlanoTelecom` · abstrata `PlanoBase` · principal `OperadoraIntelige
 
 ## 18. Lavanderia  (`T18_Lavanderia`)
 
-Criar a interface ServicoLavanderia com os metodos calcularCusto(int pecas), calcularCusto(int pecas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata LavagemBase, com os atributos nome, descricao e precoBase. Criar as subclasses LavagemRoupa, LavagemEdredom e LavagemTerno, cada uma com seu atributo especifico: LavagemRoupa (tecido); LavagemEdredom (tamanho); LavagemTerno (cor). Por fim, criar LavanderiaInteligente com main para solicitar pecas e exibir os custos com e sem passar e embalar.
+Criar a interface ServicoLavanderia com os métodos calcularCusto(int pecas), calcularCusto(int pecas, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata LavagemBase, com os atributos nome, descricao e precoBase. Criar as subclasses LavagemRoupa, LavagemEdredom e LavagemTerno, cada uma com seu atributo específico: LavagemRoupa (tecido); LavagemEdredom (tamanho); LavagemTerno (cor). Por fim, criar LavanderiaInteligente com main para solicitar peças e exibir os custos com e sem passar e embalar.
 
 Interface `ServicoLavanderia` · abstrata `LavagemBase` · principal `LavanderiaInteligente` · unidade `pecas` · extra: passar e embalar
 
@@ -224,9 +224,9 @@ Interface `ServicoLavanderia` · abstrata `LavagemBase` · principal `Lavanderia
 
 ## 19. Buffet de Eventos  (`T19_Buffet`)
 
-Criar a interface ServicoEvento com os metodos calcularCusto(int convidados), calcularCusto(int convidados, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata EventoBase, com os atributos nome, descricao e precoBase. Criar as subclasses FestaInfantil, Casamento e EventoCorporativo, cada uma com seu atributo especifico: FestaInfantil (tema); Casamento (estilo); EventoCorporativo (empresa). Por fim, criar BuffetInteligente com main para solicitar convidados e exibir os custos com e sem decoracao especial.
+Criar a interface ServicoEvento com os métodos calcularCusto(int convidados), calcularCusto(int convidados, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata EventoBase, com os atributos nome, descricao e precoBase. Criar as subclasses FestaInfantil, Casamento e EventoCorporativo, cada uma com seu atributo específico: FestaInfantil (tema); Casamento (estilo); EventoCorporativo (empresa). Por fim, criar BuffetInteligente com main para solicitar convidados e exibir os custos com e sem decoração especial.
 
-Interface `ServicoEvento` · abstrata `EventoBase` · principal `BuffetInteligente` · unidade `convidados` · extra: decoracao especial
+Interface `ServicoEvento` · abstrata `EventoBase` · principal `BuffetInteligente` · unidade `convidados` · extra: decoração especial
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|
@@ -234,11 +234,11 @@ Interface `ServicoEvento` · abstrata `EventoBase` · principal `BuffetInteligen
 | `Casamento` | `estilo` | R$ 120,00 | R$ 40,00 | R$ 360,00 | R$ 480,00 |
 | `EventoCorporativo` | `empresa` | R$ 80,00 | R$ 25,00 | R$ 240,00 | R$ 315,00 |
 
-## 20. Salao de Beleza  (`T20_SalaoBeleza`)
+## 20. Salão de Beleza  (`T20_SalaoBeleza`)
 
-Criar a interface ServicoSalao com os metodos calcularCusto(int sessoes), calcularCusto(int sessoes, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoBelezaBase, com os atributos nome, descricao e precoBase. Criar as subclasses CorteCabelo, Manicure e Coloracao, cada uma com seu atributo especifico: CorteCabelo (estilo); Manicure (tipoEsmalte); Coloracao (cor). Por fim, criar SalaoInteligente com main para solicitar sessoes e exibir os custos com e sem hidratacao.
+Criar a interface ServicoSalao com os métodos calcularCusto(int sessoes), calcularCusto(int sessoes, boolean extra), obterTipo() e exibirInfo(). Implementar a interface na classe abstrata ServicoBelezaBase, com os atributos nome, descricao e precoBase. Criar as subclasses CorteCabelo, Manicure e Coloracao, cada uma com seu atributo específico: CorteCabelo (estilo); Manicure (tipoEsmalte); Coloracao (cor). Por fim, criar SalaoInteligente com main para solicitar sessões e exibir os custos com e sem hidratação.
 
-Interface `ServicoSalao` · abstrata `ServicoBelezaBase` · principal `SalaoInteligente` · unidade `sessoes` · extra: hidratacao
+Interface `ServicoSalao` · abstrata `ServicoBelezaBase` · principal `SalaoInteligente` · unidade `sessoes` · extra: hidratação
 
 | Subclasse | Atributo | Preço-base | Adicional | Sem extra (3) | Com extra (3) |
 |---|---|---|---|---|---|

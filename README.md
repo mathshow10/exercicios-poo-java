@@ -44,7 +44,7 @@ classDiagram
 | 01 | [Hospital Inteligente](T01_Hospital/src) | `ServicoHospitalar` | `Internacao`, `Fisioterapia`, `AlimentacaoHospitalar` |
 | 02 | [Escola de Cursos](T02_Escola/src) | `CursoEscola` | `CursoIngles`, `CursoInformatica`, `ReforcoEscolar` |
 | 03 | [Academia Fitness](T03_Academia/src) | `PlanoAcademia` | `Musculacao`, `Natacao`, `Pilates` |
-| 04 | [Locadora de Veiculos](T04_Locadora/src) | `LocacaoVeiculo` | `AluguelCarro`, `AluguelMoto`, `AluguelCaminhao` |
+| 04 | [Locadora de Veículos](T04_Locadora/src) | `LocacaoVeiculo` | `AluguelCarro`, `AluguelMoto`, `AluguelCaminhao` |
 | 05 | [Estacionamento](T05_Estacionamento/src) | `ServicoEstacionamento` | `VagaCarro`, `VagaMoto`, `VagaCaminhonete` |
 | 06 | [Pet Shop](T06_PetShop/src) | `ServicoPetShop` | `BanhoPet`, `TosaPet`, `HospedagemPet` |
 | 07 | [Restaurante Delivery](T07_Delivery/src) | `PedidoDelivery` | `Pizza`, `Hamburguer`, `Marmita` |
@@ -53,14 +53,14 @@ classDiagram
 | 10 | [Plataforma de Streaming](T10_Streaming/src) | `AssinaturaStreaming` | `StreamingFilmes`, `StreamingMusica`, `StreamingJogos` |
 | 11 | [Biblioteca](T11_Biblioteca/src) | `EmprestimoBiblioteca` | `EmprestimoLivro`, `EmprestimoRevista`, `ReservaSalaEstudo` |
 | 12 | [Banco Digital](T12_Banco/src) | `ServicoBancario` | `ContaCorrente`, `CartaoCredito`, `SeguroVida` |
-| 13 | [Oficina Mecanica](T13_Oficina/src) | `ServicoOficina` | `TrocaOleo`, `Alinhamento`, `RevisaoCompleta` |
-| 14 | [Companhia Aerea](T14_CompanhiaAerea/src) | `PassagemAerea` | `ClasseEconomica`, `ClasseExecutiva`, `PrimeiraClasse` |
-| 15 | [Agencia de Viagens](T15_AgenciaViagens/src) | `PacoteViagem` | `PacoteNacional`, `PacoteInternacional`, `Cruzeiro` |
+| 13 | [Oficina Mecânica](T13_Oficina/src) | `ServicoOficina` | `TrocaOleo`, `Alinhamento`, `RevisaoCompleta` |
+| 14 | [Companhia Aérea](T14_CompanhiaAerea/src) | `PassagemAerea` | `ClasseEconomica`, `ClasseExecutiva`, `PrimeiraClasse` |
+| 15 | [Agência de Viagens](T15_AgenciaViagens/src) | `PacoteViagem` | `PacoteNacional`, `PacoteInternacional`, `Cruzeiro` |
 | 16 | [Coworking](T16_Coworking/src) | `EspacoCoworking` | `MesaCompartilhada`, `SalaReuniao`, `Auditorio` |
 | 17 | [Operadora de Telecom](T17_Operadora/src) | `PlanoTelecom` | `PlanoInternet`, `PlanoCelular`, `TvAssinatura` |
 | 18 | [Lavanderia](T18_Lavanderia/src) | `ServicoLavanderia` | `LavagemRoupa`, `LavagemEdredom`, `LavagemTerno` |
 | 19 | [Buffet de Eventos](T19_Buffet/src) | `ServicoEvento` | `FestaInfantil`, `Casamento`, `EventoCorporativo` |
-| 20 | [Salao de Beleza](T20_SalaoBeleza/src) | `ServicoSalao` | `CorteCabelo`, `Manicure`, `Coloracao` |
+| 20 | [Salão de Beleza](T20_SalaoBeleza/src) | `ServicoSalao` | `CorteCabelo`, `Manicure`, `Coloracao` |
 
 Os enunciados e os valores esperados estão em [ENUNCIADOS_20_TEMAS.md](ENUNCIADOS_20_TEMAS.md).
 
