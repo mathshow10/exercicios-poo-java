@@ -1,0 +1,10 @@
+# Gerados pelo Eclipse e pelo javac
+bin/
+*.class
+__pycache__/
+
+# Cópias do mesmo conteúdo, só no PC
+*.zip
+*.pdf
+CLAUDE*.md
+*.bak*
